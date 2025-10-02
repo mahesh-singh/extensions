@@ -1,0 +1,1 @@
+import"./_virtual_wxt-html-plugins-CASRt4Tk.js";import{d as i}from"./index-D0ZDg0_D.js";const o=window.location.hash,t=o.slice(1);window.addEventListener("click",async s=>{s.isTrusted&&await i(t,"Store Asset")});

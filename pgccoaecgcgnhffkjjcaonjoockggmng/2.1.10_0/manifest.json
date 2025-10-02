@@ -1,0 +1,47 @@
+{
+   "action": {
+      "default_icon": "logo48.png",
+      "default_title": "Dropship"
+   },
+   "background": {
+      "service_worker": "/app/background.js"
+   },
+   "content_scripts": [ {
+      "exclude_matches": [ "https://www.facebook.com/*", "https://app-adsaver.prod.dropship.io/*" ],
+      "js": [ "/static/js/main.js" ],
+      "matches": [ "\u003Call_urls>" ]
+   }, {
+      "css": [ "/adSaver/content.css" ],
+      "js": [ "/adSaver/config.js", "/adSaver/content.js" ],
+      "matches": [ "*://www.facebook.com/*" ]
+   } ],
+   "description": "Monitor the sales revenue of e-commerce stores and make informed decisions to discover your next winning product to sell.",
+   "externally_connectable": {
+      "matches": [ "https://*.dropship.io/*", "https://*.dropship.dataforest.tech/*" ]
+   },
+   "host_permissions": [ "*://*/*" ],
+   "icons": {
+      "128": "logo128.png",
+      "16": "logo16.png",
+      "48": "logo48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhYRmM8JmLjPdwSwaMpFjSu9G9PrUuVuDRMAFhscyeaRkTn33iCNw7XQfCU26Z14UshevRgIWH456L4OHGLvaTD4Vea/OZ6C9y3pfbiXGuTYLgZMUNOVshqPKH/FV1InedcHGbmHPY8M9KfPqFiOllul8SYzr8pCeAUF24shmd98b4okUgepqEhsFP4FiWmnza5ji0eWZQATFuSg0tew+vGc3WJl5OvL/bTlQ1dreFcT7f0HA1MDL/nBNYJ7pJbEN4yYjTxWh7h/PJw15g7lyrgpblNwyOAoAF01aPyDPjuKYvWJvvGzFYUHV7SKymtn4R5mlbzK8mE1E6aME/98XkwIDAQAB",
+   "manifest_version": 3,
+   "name": "Dropship - Product Research",
+   "permissions": [ "tabs", "storage", "identity", "identity.email", "webRequest", "scripting" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.1.10",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "/static/*" ]
+   }, {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "/adSaver/popup.html" ]
+   }, {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "/adSaver/empty.html" ]
+   }, {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "/adSaver/config.js" ]
+   } ]
+}

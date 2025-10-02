@@ -1,0 +1,1 @@
+import"./_virtual_wxt-html-plugins-CASRt4Tk.js";const t=window.location.hash,e=t.slice(1);window.addEventListener("click",async s=>{var a;(a=window.top)==null||a.postMessage({action:"navigateTo",route:"/alibaba"},"*"),setTimeout(()=>{var o;(o=window.top)==null||o.postMessage({url:e,action:"alibabaUrlReady"},"*")},100)});

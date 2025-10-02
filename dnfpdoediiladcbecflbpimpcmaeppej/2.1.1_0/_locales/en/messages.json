@@ -1,0 +1,431 @@
+{
+   "addToAnalysis_button": {
+      "message": "Add to Analysis"
+   },
+   "addToAnalysis_title": {
+      "message": "Add $1 to your profile analysis"
+   },
+   "alibaba_button": {
+      "message": "Search a product"
+   },
+   "alibaba_controls_cancel": {
+      "message": "Cancel"
+   },
+   "alibaba_controls_capture": {
+      "message": "Capture"
+   },
+   "alibaba_info": {
+      "message": "Drag a portion from the screen to find similar products"
+   },
+   "alibaba_results": {
+      "message": "Similar Products"
+   },
+   "alibaba_settings": {
+      "message": "Search similar products"
+   },
+   "apps": {
+      "message": "Apps"
+   },
+   "auth_login": {
+      "message": "Login"
+   },
+   "auth_loginToContinue": {
+      "message": "Please log in to continue"
+   },
+   "auth_signin": {
+      "message": "Sign In"
+   },
+   "brandkit_colors": {
+      "message": "Colors"
+   },
+   "brandkit_fonts": {
+      "message": "Fonts"
+   },
+   "brandkit_pageAssets": {
+      "message": "Page Assets"
+   },
+   "brandkit_settings_assetDownloader": {
+      "message": "Enable Download Button on Assets"
+   },
+   "brandkit_settings_componentOutliner": {
+      "message": "Enable Component Outliner"
+   },
+   "checklist_cartPage": {
+      "message": "Cart Page"
+   },
+   "checklist_checkoutPage": {
+      "message": "Checkout Page"
+   },
+   "checklist_collectionPage": {
+      "message": "Collection Page"
+   },
+   "checklist_homePage": {
+      "message": "Home Page"
+   },
+   "checklist_items_cartPage_item_0": {
+      "message": "Colors are consistent with the product page"
+   },
+   "checklist_items_cartPage_item_1": {
+      "message": "A timer is present to create urgency"
+   },
+   "checklist_items_cartPage_item_2": {
+      "message": "A trust badge is visible for reassurance"
+   },
+   "checklist_items_cartPage_item_3": {
+      "message": "Delivery times are clearly indicated"
+   },
+   "checklist_items_checkoutPage_item_0": {
+      "message": "The logo is visible in the checkout header"
+   },
+   "checklist_items_checkoutPage_item_1": {
+      "message": "A trust badge + support are visible at the top"
+   },
+   "checklist_items_checkoutPage_item_2": {
+      "message": "Delivery times are well configured"
+   },
+   "checklist_items_checkoutPage_item_3": {
+      "message": "Two delivery options: standard and express"
+   },
+   "checklist_items_checkoutPage_item_4": {
+      "message": "The estimated delivery date is visible"
+   },
+   "checklist_items_checkoutPage_item_5": {
+      "message": "Only one country available if selling locally"
+   },
+   "checklist_items_collectionPage_item_0": {
+      "message": "Use high-quality, zoomable product images"
+   },
+   "checklist_items_collectionPage_item_1": {
+      "message": "Incorporate user-generated content for authenticity"
+   },
+   "checklist_items_collectionPage_item_2": {
+      "message": "Implement quick view options for product details"
+   },
+   "checklist_items_collectionPage_item_3": {
+      "message": "Add filters to refine product searches"
+   },
+   "checklist_items_collectionPage_item_4": {
+      "message": "Enable comparison features between similar products"
+   },
+   "checklist_items_collectionPage_item_5": {
+      "message": "Utilize color swatches for available variants"
+   },
+   "checklist_items_collectionPage_item_6": {
+      "message": "Display real-time inventory levels for urgency"
+   },
+   "checklist_items_homePage_item_0": {
+      "message": "The page is clear, professional, and not overloaded"
+   },
+   "checklist_items_homePage_item_1": {
+      "message": "Main products are visible upon arrival"
+   },
+   "checklist_items_homePage_item_2": {
+      "message": "The visual hierarchy is simple and direct"
+   },
+   "checklist_items_homePage_item_3": {
+      "message": "The store's promise is clearly displayed"
+   },
+   "checklist_items_homePage_item_4": {
+      "message": "The benefits of buying from you are highlighted"
+   },
+   "checklist_items_homePage_item_5": {
+      "message": "A customer contact method is easily accessible"
+   },
+   "checklist_items_productPage_item_0": {
+      "message": "The header builds trust, desire, and urgency"
+   },
+   "checklist_items_productPage_item_1": {
+      "message": "Photos are clear, professional, and high quality"
+   },
+   "checklist_items_productPage_item_2": {
+      "message": "The product name highlights a clear benefit"
+   },
+   "checklist_items_productPage_item_3": {
+      "message": "The strikethrough price and discount are clearly visible"
+   },
+   "checklist_items_productPage_item_4": {
+      "message": "A bundle is offered if relevant"
+   },
+   "checklist_items_productPage_item_5": {
+      "message": "Bundle names are clear and attractive"
+   },
+   "checklist_items_productPage_item_6": {
+      "message": "The 'Add to Cart' button works well"
+   },
+   "checklist_items_productPage_item_7": {
+      "message": "Trust logos are below the cart button"
+   },
+   "checklist_items_productPage_item_8": {
+      "message": "The site is as professional as market leaders'"
+   },
+   "checklist_productPage": {
+      "message": "Product Page"
+   },
+   "colors_accent": {
+      "message": "Accent"
+   },
+   "colors_additional": {
+      "message": "Additional"
+   },
+   "colors_background": {
+      "message": "Background"
+   },
+   "colors_primary": {
+      "message": "Primary"
+   },
+   "colors_secondary": {
+      "message": "Secondary"
+   },
+   "colors_text": {
+      "message": "Text"
+   },
+   "componentOutliner_general_addToCart": {
+      "message": "Add to Cart Form"
+   },
+   "componentOutliner_general_announcementBar": {
+      "message": "Announcement Bar"
+   },
+   "componentOutliner_general_collapsible": {
+      "message": "Collapsible content"
+   },
+   "componentOutliner_general_cta": {
+      "message": "Call to Action Button"
+   },
+   "componentOutliner_general_footer": {
+      "message": "Footer"
+   },
+   "componentOutliner_general_header": {
+      "message": "Header"
+   },
+   "componentOutliner_general_imageWithText": {
+      "message": "Image with Text"
+   },
+   "componentOutliner_general_newsletter": {
+      "message": "Newsletter"
+   },
+   "componentOutliner_general_relatedProducts": {
+      "message": "Related Products"
+   },
+   "componentOutliner_general_reviews": {
+      "message": "Reviews/Ratings"
+   },
+   "componentOutliner_general_subscribeForm": {
+      "message": "Email Form"
+   },
+   "componentOutliner_product_comparePrice": {
+      "message": "Compare at Price"
+   },
+   "componentOutliner_product_description": {
+      "message": "Product Description"
+   },
+   "componentOutliner_product_gallery": {
+      "message": "Image Gallery"
+   },
+   "componentOutliner_product_main": {
+      "message": "Main Product Content"
+   },
+   "componentOutliner_product_options": {
+      "message": "Product General Options"
+   },
+   "componentOutliner_product_price": {
+      "message": "Price"
+   },
+   "componentOutliner_product_sale": {
+      "message": "Sale"
+   },
+   "componentOutliner_product_share": {
+      "message": "Store Share Links"
+   },
+   "componentOutliner_product_shippingInfo": {
+      "message": "Shipping Information"
+   },
+   "componentOutliner_product_sizeOptions": {
+      "message": "Size Options"
+   },
+   "componentOutliner_product_stockContainer": {
+      "message": "Items left in stock"
+   },
+   "componentOutliner_product_title": {
+      "message": "Product Title"
+   },
+   "componentOutliner_product_warnings": {
+      "message": "Warnings/Alerts"
+   },
+   "downloadAll": {
+      "message": "Download All"
+   },
+   "error_addToAnalysis_limit": {
+      "message": "Limit has reached!"
+   },
+   "error_userIsRestricted": {
+      "message": "You have reached the limit of stores you can view today."
+   },
+   "estDailySales": {
+      "message": "Est. Daily Sales"
+   },
+   "estMonthlySales": {
+      "message": "Est. Monthly Sales"
+   },
+   "last3Months": {
+      "message": "Last 3 Months"
+   },
+   "lastMonth": {
+      "message": "Last Month"
+   },
+   "learnMore": {
+      "message": "Learn More"
+   },
+   "loading": {
+      "message": "Loading"
+   },
+   "market": {
+      "message": "Market"
+   },
+   "monthlyVisits": {
+      "message": "Monthly Visits"
+   },
+   "months_short_apr": {
+      "message": "Apr"
+   },
+   "months_short_aug": {
+      "message": "Aug"
+   },
+   "months_short_dec": {
+      "message": "Dec"
+   },
+   "months_short_feb": {
+      "message": "Feb"
+   },
+   "months_short_jan": {
+      "message": "Jan"
+   },
+   "months_short_jul": {
+      "message": "Jul"
+   },
+   "months_short_jun": {
+      "message": "Jun"
+   },
+   "months_short_mar": {
+      "message": "Mar"
+   },
+   "months_short_may": {
+      "message": "May"
+   },
+   "months_short_nov": {
+      "message": "Nov"
+   },
+   "months_short_oct": {
+      "message": "Oct"
+   },
+   "months_short_sep": {
+      "message": "Sep"
+   },
+   "nav_alibaba": {
+      "message": "Find Similar Products"
+   },
+   "nav_brandkit": {
+      "message": "Brand Kit"
+   },
+   "nav_checklist": {
+      "message": "Checklist"
+   },
+   "nav_home": {
+      "message": "Home"
+   },
+   "nav_pixels": {
+      "message": "Pixels"
+   },
+   "nav_products": {
+      "message": "Products"
+   },
+   "new": {
+      "message": "New"
+   },
+   "niche": {
+      "message": "Niche"
+   },
+   "pixels_adsLibrary": {
+      "message": "Ads Library"
+   },
+   "pixels_descriptions_facebook": {
+      "message": "Discover Ads running on all Meta platforms"
+   },
+   "pixels_descriptions_google": {
+      "message": "Discover Ads for Google Search..."
+   },
+   "pixels_descriptions_instagram": {
+      "message": "Discover Ads running on Instagram"
+   },
+   "pixels_descriptions_pinterest": {
+      "message": "Discover Ads running on Pinterest"
+   },
+   "pixels_descriptions_reddit": {
+      "message": "Discover Ads running on Reddit"
+   },
+   "pixels_descriptions_snapchat": {
+      "message": "Discover Ads running on Snapchat"
+   },
+   "pixels_descriptions_tiktok": {
+      "message": "Discover Ads running on TikTok"
+   },
+   "pixels_descriptions_twitter": {
+      "message": "Discover Ads running on Twitter"
+   },
+   "pixels_inactive": {
+      "message": "Inactive"
+   },
+   "pixels_live": {
+      "message": "Live"
+   },
+   "pixels_pixels": {
+      "message": "Pixels"
+   },
+   "please": {
+      "message": "Please"
+   },
+   "productCount": {
+      "message": "Products Count"
+   },
+   "products_bestSellers": {
+      "message": "Bestseller"
+   },
+   "products_list": {
+      "message": "Products List"
+   },
+   "products_newest": {
+      "message": "Newest"
+   },
+   "salesAndPrices": {
+      "message": "Sales & Prices"
+   },
+   "storeAsset": {
+      "message": "Store Asset"
+   },
+   "storeScreenshot": {
+      "message": "Store Screenshot"
+   },
+   "theme": {
+      "message": "Theme"
+   },
+   "toViewUnlimitedStores": {
+      "message": "to view unlimited stores."
+   },
+   "trafficOverTime": {
+      "message": "Traffic Over Time"
+   },
+   "trafficShare": {
+      "message": "Traffic Share"
+   },
+   "upgradeYourPlan": {
+      "message": "upgrade your plan"
+   },
+   "viewAnalysis_button": {
+      "message": "View Store Analysis"
+   },
+   "viewAnalysis_title": {
+      "message": "View $1 store analysis"
+   },
+   "year": {
+      "message": "Year"
+   }
+}

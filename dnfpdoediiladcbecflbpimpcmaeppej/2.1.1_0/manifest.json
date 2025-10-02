@@ -1,0 +1,37 @@
+{
+   "action": {
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "content-scripts/content.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_start"
+   }, {
+      "css": [ "content-scripts/ui.css" ],
+      "matches": [ "*://*/*" ]
+   } ],
+   "default_locale": "en",
+   "description": "Copyfy detects shopify stores and provide all data about the store.",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "icon/128.png",
+      "16": "icon/16.png",
+      "32": "icon/32.png",
+      "48": "icon/48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwvFHeDCTLAtDV6Za7/mtcZGZUIXFNMs8iCglnKj6sOuTQH3ubEZPVVicv6sLqYL7Qt9yVxZwRLL4N2qgvntNhl3woPzfamPZ/1RvURI+JkKXTAPgqCZ/O9r2M3LP8zo79NKz/bFH+qS+WzG9I6RnkZZdUH28jWi1ZIUzs6wk7tM8JzR5wrCFe7xRKQaGEqFpp5BSvP3XzTEAM1ppltYYE+5NmFafZYognOb2Cp/7EkngO0y2LDQeVjiD8vGArvXvt/5VygItcqCvu9FLWcFtTlX9EOigxF81qjWZV9GPErPvCqvde059eLWcIAvzwYjPQhxfKZhTtRkIOsDgfI1wRwIDAQAB",
+   "manifest_version": 3,
+   "name": "Copyfy",
+   "permissions": [ "unlimitedStorage", "storage", "cookies" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.1.1",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "offer-shopify.png", "popup-ui.html", "icon-ui.html", "download-icon.html", "component-label.html", "similar-products.html", "logos/*", "_locales/*" ]
+   }, {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "content-scripts/content.css" ]
+   } ]
+}

@@ -1,0 +1,431 @@
+{
+   "addToAnalysis_button": {
+      "message": "Ajouter à l'Analyse"
+   },
+   "addToAnalysis_title": {
+      "message": "Ajouter $1 à l'analyse de votre profil"
+   },
+   "alibaba_button": {
+      "message": "Rechercher"
+   },
+   "alibaba_controls_cancel": {
+      "message": "Annuler"
+   },
+   "alibaba_controls_capture": {
+      "message": "Séléctionner"
+   },
+   "alibaba_info": {
+      "message": "Faites glisser une partie de l'écran pour trouver des produits similaires"
+   },
+   "alibaba_results": {
+      "message": "Produits trouvés"
+   },
+   "alibaba_settings": {
+      "message": "Rechercher le produit sur Aliexpress "
+   },
+   "apps": {
+      "message": "Applications utilisées"
+   },
+   "auth_login": {
+      "message": "Se connecter"
+   },
+   "auth_loginToContinue": {
+      "message": "Veuillez vous connecter pour continuer"
+   },
+   "auth_signin": {
+      "message": "S'identifier"
+   },
+   "brandkit_colors": {
+      "message": "Couleurs utilisées"
+   },
+   "brandkit_fonts": {
+      "message": "Polices utilisées"
+   },
+   "brandkit_pageAssets": {
+      "message": "Images et vidéos du site"
+   },
+   "brandkit_settings_assetDownloader": {
+      "message": "Activer le Bouton de Téléchargement"
+   },
+   "brandkit_settings_componentOutliner": {
+      "message": "Activer la détection des composants"
+   },
+   "checklist_cartPage": {
+      "message": "Page Panier"
+   },
+   "checklist_checkoutPage": {
+      "message": "Page de Paiement"
+   },
+   "checklist_collectionPage": {
+      "message": "Page de Collection"
+   },
+   "checklist_homePage": {
+      "message": "Page d'Accueil"
+   },
+   "checklist_items_cartPage_item_0": {
+      "message": "Les couleurs sont cohérentes avec la page produit"
+   },
+   "checklist_items_cartPage_item_1": {
+      "message": "Un timer est présent pour créer de l’urgence"
+   },
+   "checklist_items_cartPage_item_2": {
+      "message": "Un trust badge est visible pour rassurer"
+   },
+   "checklist_items_cartPage_item_3": {
+      "message": "Les délais de livraison sont indiqués clairement"
+   },
+   "checklist_items_checkoutPage_item_0": {
+      "message": "Le logo est visible dans le header du checkout"
+   },
+   "checklist_items_checkoutPage_item_1": {
+      "message": "Un trust badge + support sont visibles en haut"
+   },
+   "checklist_items_checkoutPage_item_2": {
+      "message": "Les délais de livraison sont bien configurés"
+   },
+   "checklist_items_checkoutPage_item_3": {
+      "message": "Deux options de livraison : simple et express"
+   },
+   "checklist_items_checkoutPage_item_4": {
+      "message": "La date de livraison estimée est visible"
+   },
+   "checklist_items_checkoutPage_item_5": {
+      "message": "Un seul pays disponible si vous vendez localement"
+   },
+   "checklist_items_collectionPage_item_0": {
+      "message": "Utiliser des images de produits de haute qualité et zoomables"
+   },
+   "checklist_items_collectionPage_item_1": {
+      "message": "Intégrer le contenu généré par les utilisateurs pour l'authenticité"
+   },
+   "checklist_items_collectionPage_item_2": {
+      "message": "Mettre en œuvre des options d'aperçu rapide pour les détails du produit"
+   },
+   "checklist_items_collectionPage_item_3": {
+      "message": "Ajouter des filtres pour affiner les recherches de produits"
+   },
+   "checklist_items_collectionPage_item_4": {
+      "message": "Activer les fonctionnalités de comparaison entre produits similaires"
+   },
+   "checklist_items_collectionPage_item_5": {
+      "message": "Utiliser des échantillons de couleurs pour les variantes disponibles"
+   },
+   "checklist_items_collectionPage_item_6": {
+      "message": "Afficher les niveaux de stock en temps réel pour créer l'urgence"
+   },
+   "checklist_items_homePage_item_0": {
+      "message": "La page est claire, pro et pas surchargée"
+   },
+   "checklist_items_homePage_item_1": {
+      "message": "Les produits principaux sont visibles dès l’arrivée"
+   },
+   "checklist_items_homePage_item_2": {
+      "message": "La hiérarchie visuelle est simple et directe"
+   },
+   "checklist_items_homePage_item_3": {
+      "message": "La promesse de la boutique est affichée clairement"
+   },
+   "checklist_items_homePage_item_4": {
+      "message": "Les avantages d’acheter chez vous sont mis en avant"
+   },
+   "checklist_items_homePage_item_5": {
+      "message": "Un moyen de contact client est facilement accessible"
+   },
+   "checklist_items_productPage_item_0": {
+      "message": "Le header crée confiance, envie et urgence"
+   },
+   "checklist_items_productPage_item_1": {
+      "message": "Les photos sont claires, pros et de bonne qualité"
+   },
+   "checklist_items_productPage_item_2": {
+      "message": "Le nom du produit met en avant un bénéfice clair"
+   },
+   "checklist_items_productPage_item_3": {
+      "message": "Le prix barré et la réduction sont bien visibles"
+   },
+   "checklist_items_productPage_item_4": {
+      "message": "Un bundle est proposé si pertinent"
+   },
+   "checklist_items_productPage_item_5": {
+      "message": "Les noms des bundles sont clairs et attractifs"
+   },
+   "checklist_items_productPage_item_6": {
+      "message": "Le bouton 'Ajouter au panier' fonctionne bien"
+   },
+   "checklist_items_productPage_item_7": {
+      "message": "Des logos de confiance sont sous le bouton panier"
+   },
+   "checklist_items_productPage_item_8": {
+      "message": "Le site est aussi pro que ceux des leaders du marché"
+   },
+   "checklist_productPage": {
+      "message": "Page Produit"
+   },
+   "colors_accent": {
+      "message": "Accentuation"
+   },
+   "colors_additional": {
+      "message": "Supplémentaire"
+   },
+   "colors_background": {
+      "message": "Arrière-plan"
+   },
+   "colors_primary": {
+      "message": "Primaire"
+   },
+   "colors_secondary": {
+      "message": "Secondaire"
+   },
+   "colors_text": {
+      "message": "Texte"
+   },
+   "componentOutliner_general_addToCart": {
+      "message": "Formulaire d'ajout au panier"
+   },
+   "componentOutliner_general_announcementBar": {
+      "message": "Barre d'annonce"
+   },
+   "componentOutliner_general_collapsible": {
+      "message": "Contenu réductible"
+   },
+   "componentOutliner_general_cta": {
+      "message": "Bouton d'appel à l'action"
+   },
+   "componentOutliner_general_footer": {
+      "message": "Pied de page"
+   },
+   "componentOutliner_general_header": {
+      "message": "En-tête"
+   },
+   "componentOutliner_general_imageWithText": {
+      "message": "Image avec texte"
+   },
+   "componentOutliner_general_newsletter": {
+      "message": "Newsletter"
+   },
+   "componentOutliner_general_relatedProducts": {
+      "message": "Produits similaires"
+   },
+   "componentOutliner_general_reviews": {
+      "message": "Avis/Évaluations"
+   },
+   "componentOutliner_general_subscribeForm": {
+      "message": "Formulaire d'inscription"
+   },
+   "componentOutliner_product_comparePrice": {
+      "message": "Prix de comparaison"
+   },
+   "componentOutliner_product_description": {
+      "message": "Description du produit"
+   },
+   "componentOutliner_product_gallery": {
+      "message": "Galerie d'images"
+   },
+   "componentOutliner_product_main": {
+      "message": "Contenu principal du produit"
+   },
+   "componentOutliner_product_options": {
+      "message": "Options générales du produit"
+   },
+   "componentOutliner_product_price": {
+      "message": "Prix"
+   },
+   "componentOutliner_product_sale": {
+      "message": "Vente"
+   },
+   "componentOutliner_product_share": {
+      "message": "Liens de partage de la boutique"
+   },
+   "componentOutliner_product_shippingInfo": {
+      "message": "Informations de livraison"
+   },
+   "componentOutliner_product_sizeOptions": {
+      "message": "Options de taille"
+   },
+   "componentOutliner_product_stockContainer": {
+      "message": "Articles restants en stock"
+   },
+   "componentOutliner_product_title": {
+      "message": "Titre du produit"
+   },
+   "componentOutliner_product_warnings": {
+      "message": "Avertissements/Alertes"
+   },
+   "downloadAll": {
+      "message": "Tout Télécharger"
+   },
+   "error_addToAnalysis_limit": {
+      "message": "Limite atteinte!"
+   },
+   "error_userIsRestricted": {
+      "message": "Vous avez atteint la limite de boutiques que vous pouvez consulter aujourd'hui."
+   },
+   "estDailySales": {
+      "message": "Ventes par jour Est."
+   },
+   "estMonthlySales": {
+      "message": "Ventes par mois Est."
+   },
+   "last3Months": {
+      "message": "Les 3 Derniers Mois"
+   },
+   "lastMonth": {
+      "message": "Le Mois Dernier"
+   },
+   "learnMore": {
+      "message": "En savoir plus"
+   },
+   "loading": {
+      "message": "Chargement"
+   },
+   "market": {
+      "message": "Marché"
+   },
+   "monthlyVisits": {
+      "message": "Visites par mois"
+   },
+   "months_short_apr": {
+      "message": "Avr"
+   },
+   "months_short_aug": {
+      "message": "Août"
+   },
+   "months_short_dec": {
+      "message": "Déc"
+   },
+   "months_short_feb": {
+      "message": "Févr"
+   },
+   "months_short_jan": {
+      "message": "Janv"
+   },
+   "months_short_jul": {
+      "message": "Juil"
+   },
+   "months_short_jun": {
+      "message": "Juin"
+   },
+   "months_short_mar": {
+      "message": "Mars"
+   },
+   "months_short_may": {
+      "message": "Mai"
+   },
+   "months_short_nov": {
+      "message": "Nov"
+   },
+   "months_short_oct": {
+      "message": "Oct"
+   },
+   "months_short_sep": {
+      "message": "Sep"
+   },
+   "nav_alibaba": {
+      "message": "Trouver des Produits Similaires"
+   },
+   "nav_brandkit": {
+      "message": "Branding"
+   },
+   "nav_checklist": {
+      "message": "Checklist"
+   },
+   "nav_home": {
+      "message": "Accueil"
+   },
+   "nav_pixels": {
+      "message": "Ads"
+   },
+   "nav_products": {
+      "message": "Produits"
+   },
+   "new": {
+      "message": "Nouveau"
+   },
+   "niche": {
+      "message": "Niche"
+   },
+   "pixels_adsLibrary": {
+      "message": "Bibliothèque de Publicités"
+   },
+   "pixels_descriptions_facebook": {
+      "message": "Découvrez les publicités diffusées sur toutes les plateformes Meta"
+   },
+   "pixels_descriptions_google": {
+      "message": "Découvrez les publicités pour la recherche Google..."
+   },
+   "pixels_descriptions_instagram": {
+      "message": "Découvrez les publicités diffusées sur Instagram"
+   },
+   "pixels_descriptions_pinterest": {
+      "message": "Découvrez les publicités diffusées sur Pinterest"
+   },
+   "pixels_descriptions_reddit": {
+      "message": "Découvrez les publicités diffusées sur Reddit"
+   },
+   "pixels_descriptions_snapchat": {
+      "message": "Découvrez les publicités diffusées sur Snapchat"
+   },
+   "pixels_descriptions_tiktok": {
+      "message": "Découvrez les publicités diffusées sur TikTok"
+   },
+   "pixels_descriptions_twitter": {
+      "message": "Découvrez les publicités diffusées sur Twitter"
+   },
+   "pixels_inactive": {
+      "message": "Inactif"
+   },
+   "pixels_live": {
+      "message": "Active"
+   },
+   "pixels_pixels": {
+      "message": "Pixels installés"
+   },
+   "please": {
+      "message": "S'il vous plaît"
+   },
+   "productCount": {
+      "message": "Nombre de Produits"
+   },
+   "products_bestSellers": {
+      "message": "Meilleures Ventes"
+   },
+   "products_list": {
+      "message": "Produits"
+   },
+   "products_newest": {
+      "message": "Derniers ajouts"
+   },
+   "salesAndPrices": {
+      "message": "Ventes & Prix"
+   },
+   "storeAsset": {
+      "message": "Actif de la Boutique"
+   },
+   "storeScreenshot": {
+      "message": "Capture d'écran de la boutique"
+   },
+   "theme": {
+      "message": "Thème utilisé"
+   },
+   "toViewUnlimitedStores": {
+      "message": "pour voir les boutiques en illimité."
+   },
+   "trafficOverTime": {
+      "message": "Trafic sur les derniers mois"
+   },
+   "trafficShare": {
+      "message": "Répartition du trafic"
+   },
+   "upgradeYourPlan": {
+      "message": "mettez à niveau votre forfait"
+   },
+   "viewAnalysis_button": {
+      "message": "Voir l'analyse de la boutique"
+   },
+   "viewAnalysis_title": {
+      "message": "Voir l'analyse de la boutique $1"
+   },
+   "year": {
+      "message": "Création en"
+   }
+}

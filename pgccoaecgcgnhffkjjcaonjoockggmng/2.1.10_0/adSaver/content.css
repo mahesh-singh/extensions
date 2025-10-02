@@ -1,0 +1,69 @@
+.ad_library_container{
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ad_library_button{
+    height: 36px;
+    width: 133px;
+    border-radius: 6px;
+    border: 1px solid #225AEA;
+    box-sizing: border-box;
+    text-align: center;
+
+    font-family: 'Inter', serif;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 34px;
+    text-decoration: none;
+    color: #225AEA;
+}
+.ad_library_button:hover{
+    text-decoration: none;
+    color: #1448CB;
+    border-color: #1448CB;
+}
+.favorites_button{
+    width: 36px;
+    height: 36px;
+    border:none;
+    cursor: pointer;
+    border-radius: 50%;
+    background-color:transparent;
+}
+
+.favorites_button:hover{
+  background-color: rgba(255, 255, 255, 0.1);
+}
+.favorites_button:hover > .star_image > path {
+  fill: #225AEA;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.star_image{
+    width:24px;
+    height:24px;
+}
+
+div:has(div.__fb-light-mode > svg > text) {
+  opacity: 0;
+  height: 0;
+}
+
+div:has(div.__fb-dark-mode > svg > text) {
+  opacity: 0;
+  height: 0;
+}
+
+/*hide facebook helper svg*/
+/*.__fb-light-mode > svg {*/
+/*  height: 0;*/
+/*  opacity: 0;*/
+/*}*/
+
+/*.__fb-dark-mode > svg {*/
+/*  height: 0;*/
+/*  opacity: 0;*/
+/*}*/
